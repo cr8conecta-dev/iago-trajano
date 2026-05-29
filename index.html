@@ -1,14 +1,458 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CR8 Conecta - Estrutura Premium de Site</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css?v=2.5">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">CR8 CONECTA</div>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#differentiation">Diferenciais</a></li>
+                    <li><a href="#method">Método PAR 360</a></li>
+                    <li><a href="#process">Processo</a></li>
+                    <li><a href="#testimonials">Resultados</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <a href="https://w.app/cr8conecta" target="_blank" class="shiny-button small header-cta">
+                <span class="shiny-button-text">Diagnóstico Gratuito</span>
+                <span class="shiny-button-icon">↗</span>
+            </a>
+            <button class="hamburger-menu" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-split">
+                <div class="hero-content">
+                    <h1>+5 anos estruturando o posicionamento digital de empresas com foco em <span class="highlight">vendas reais</span>.</h1>
+                    <h2>Não geramos apenas cliques. Construímos pontes sólidas de comunicação e conexão entre o seu negócio e o seu cliente ideal. Menos ruído, mais previsibilidade.</h2>
+                    
+                    <div class="hero-cta-group">
+                        <a href="https://w.app/cr8conecta" target="_blank" class="shiny-button">
+                            <span class="shiny-button-text">Fazer um Diagnóstico do Meu Negócio</span>
+                            <span class="shiny-button-icon">↗</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-support">
+                        Identificamos exatamente o que está travando o crescimento comercial da sua empresa e implementamos a solução mais viável para destravar seus resultados. Somos o seu parceiro estratégico de ponta a ponta.
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="hero-image-container">
+                        <img src="assets/webp/carlos-capa.webp" alt="Carlos - CR8 Conecta" class="carlos-main-img blur-in">
+                        <img src="assets/webp/icone-meta.webp" alt="Ícone Meta Ads" class="hero-icon icon-meta">
+                        <img src="assets/webp/grafico.webp" alt="Ícone de Gráfico de Vendas" class="hero-icon icon-vendas">
+                        <img src="assets/webp/icone-google.webp" alt="Ícone Google Ads" class="hero-icon icon-google">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="scanner-line"></div>
+
+    <section id="differentiation" class="differentiation scroll-reveal">
+        <div class="container">
+            <div class="diff-grid">
+                <div class="diff-col left">
+                    <div class="diff-quote">
+                        Atuamos como um verdadeiro braço estratégico e comercial do seu negócio, focado em <span style="color: #a8c5ff;">facilitar e estruturar processos que geram vendas</span> consistentes.
+                    </div>
+                </div>
+                <div class="diff-col right">
+                    <div class="diff-card-minimal">
+                        <span class="accent-pill-line"></span>
+                        <h3>Como Fazemos</h3>
+                        <p>Baseamos nossa entrega em clareza técnica e transparência. Todo projeto na CR8 Conecta nasce de um diagnóstico profundo para entender o seu mercado e cenário atual. A partir daí, desenhamos e calibramos cada engrenagem digital para garantir que a comunicação com o seu cliente seja limpa, rápida e altamente lucrativa.</p>
+                    </div>
+                    <div class="diff-card-minimal" style="margin-bottom: 0;">
+                        <h3>Nosso Compromisso</h3>
+                        <p>Construir parcerias de longo prazo onde a proximidade e a comunicação sem ruídos são prioridades. Nós crescemos junto com você.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section section-light-theme">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Nossos Serviços</h2>
+            <p class="section-subtitle scroll-reveal">Soluções completas para estruturar o seu crescimento digital de ponta a ponta.</p>
+            <div class="services-grid">
+                <div class="service-card-original blur-in">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <span class="service-name">CRM</span>
+                    <p class="service-description">Organize e acelere seu atendimento.</p>
+                </div>
+                <div class="service-card-original blur-in">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                    </div>
+                    <span class="service-name">ANÚNCIOS ONLINE</span>
+                    <p class="service-description">Atraia clientes prontos para comprar.</p>
+                </div>
+                <div class="service-card-original blur-in">
+                    <div class="service-icon">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                    </div>
+                    <span class="service-name">AUTOMAÇÃO</span>
+                    <p class="service-description">Otimize processos e ganhe escala.</p>
+                </div>
+                 <div class="service-card-original blur-in">
+                    <div class="service-icon">
+                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="feather feather-layout"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+                    </div>
+                    <span class="service-name">LANDING PAGES</span>
+                    <p class="service-description">Páginas que convertem visitantes em clientes.</p>
+                </div>
+                <div class="service-card-original blur-in">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="feather feather-globe"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    </div>
+                    <span class="service-name">SITES</span>
+                    <p class="service-description">Criamos sites institucionais e landing pages de alta performance.</p>
+                </div>
+                <div class="service-card-original blur-in">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="feather feather-share-2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                    </div>
+                    <span class="service-name">GESTÃO DE REDES SOCIAIS</span>
+                    <p class="service-description">Gerenciamos seus perfis para engajar e construir autoridade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="premium-divider-container scroll-reveal">
+        <h2 class="transition-phrase">CHEGOU A HORA DE TER UM CAMINHO CLARO</h2>
+        <div class="laser-line"></div>
+    </div>
+
+    <section id="method" class="method section-light-theme">
+        <div class="container">
+            <div class="scroll-reveal">
+                <h2 class="section-title">O Método PAR 360</h2>
+                <p class="section-subtitle">Para fazer sua empresa crescer de forma previsível e segura, nós aplicamos uma visão completa, integrada e sem pontos cegos para o comercial do seu negócio.</p>
+            </div>
+            
+            <div class="method-interactive-container">
+                <div class="premium-pillar-card blur-in delay-1">
+                    <div class="pillar-header-wrap">
+                        <h3 class="premium-pillar-title"><span class="premium-badge">Pilar 01</span> Posicionamento</h3>
+                    </div>
+                    <div class="premium-pillar-content">
+                        <ul class="premium-pillar-list">
+                            <li>Landing Page focada em conversão</li>
+                            <li>Configuração do Google Meu Negócio</li>
+                            <li>Vitrine profissional no Instagram</li>
+                        </ul>
+                        <div class="premium-real-benefit">
+                            <strong>Benefício Real</strong>
+                            Sua empresa aparece com autoridade máxima e de forma altamente profissional para quem já busca o que você faz, sem depender de algoritmos.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="premium-pillar-card blur-in delay-2">
+                    <div class="pillar-header-wrap">
+                        <h3 class="premium-pillar-title"><span class="premium-badge">Pilar 02</span> Atração</h3>
+                    </div>
+                    <div class="premium-pillar-content">
+                        <ul class="premium-pillar-list">
+                            <li>Campanhas ativas no Google Ads</li>
+                            <li>Estratégias cirúrgicas no Meta Ads</li>
+                            <li>Remarketing focado em conversão</li>
+                        </ul>
+                        <div class="premium-real-benefit">
+                            <strong>Benefício Real</strong>
+                            Anúncios direcionados exatamente para quem já está pronto para comprar, capturando o cliente no momento exato da dor ou necessidade.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="premium-pillar-card blur-in delay-3">
+                    <div class="pillar-header-wrap">
+                        <h3 class="premium-pillar-title"><span class="premium-badge">Pilar 03</span> Retenção</h3>
+                    </div>
+                    <div class="premium-pillar-content">
+                        <ul class="premium-pillar-list">
+                            <li>Fluxo de atendimento no WhatsApp</li>
+                            <li>Implantação de CRM e funil de vendas</li>
+                            <li>Inteligência Artificial de agilidade</li>
+                        </ul>
+                        <div class="premium-real-benefit">
+                            <strong>Benefício Real</strong>
+                            Nenhum lead é perdido por falta de acompanhamento. Organizamos e capacitamos seu time para responder com velocidade extrema sem perder a humanização.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="centered-cta-container">
+                <a href="https://w.app/cr8conecta" target="_blank" class="shiny-button">
+                    <span class="shiny-button-text">Quero Aplicar o Método PAR 360</span>
+                    <span class="shiny-button-icon">↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process">
+        <div class="container">
+            <div class="scroll-reveal" style="margin-bottom: 20px;">
+                <h2 class="section-title">Processo Transparente</h2>
+                <p class="section-subtitle">Uma boa conexão exige uma comunicação clara. O caminho com a CR8 Conecta é simples, visual e dividido em 3 momentos:</p>
+            </div>
+            
+            <div class="process-flow">
+                <div class="process-sidebar">
+                    <span class="process-badge">Nossa Esteira de Desempenho</span>
+                    <h2>Como desenhamos o crescimento do seu negócio.</h2>
+                </div>
+                
+                <div class="process-steps-container">
+                    <div class="process-card-tech scroll-reveal delay-1">
+                        <div class="tech-header">
+                            <div class="tech-num">/* ESTÁGIO_01 */</div>
+                            <h3 class="tech-title">Diagnóstico Deep</h3>
+                        </div>
+                        <div class="tech-content">
+                            <p>Análise cirúrgica da sua operação atual. Mapeamos os gargalos de vendas e identificamos onde o seu negócio está perdendo dinheiro para a concorrência. O resultado é um plano estratégico baseado em dados, totalmente livre de suposições ou achismos de mercado.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-card-tech scroll-reveal delay-2">
+                        <div class="tech-header">
+                            <div class="tech-num">/* ESTÁGIO_02 */</div>
+                            <h3 class="tech-title">Estruturação Ativa</h3>
+                        </div>
+                        <div class="tech-content">
+                            <p>Construção da sua engrenagem digital de elite. Desenvolvemos suas páginas de alta conversão, integramos e padronizamos os fluxos de automação do seu CRM e colocamos no ar campanhas de tráfego cirúrgicas para capturar o público comprador no momento exato.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-card-tech scroll-reveal delay-3">
+                        <div class="tech-header">
+                            <div class="tech-num">/* ESTÁGIO_03 */</div>
+                            <h3 class="tech-title">Otimização Contínua</h3>
+                        </div>
+                        <div class="tech-content">
+                            <p>Aceleração comercial com previsibilidade. Conduzimos uma auditoria minuciosa e semanal de todas as métricas para eliminar o desperdício de verba publicitária e escalar o orçamento nas campanhas de maior lucro real, garantindo tração consistente de ponta a ponta.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team-section blur-in">
+        <div class="container">
+            <span class="accent-pill-line"></span>
+            <h2 class="section-title">Nossos Especialistas</h2>
+            <p class="section-subtitle">Conheça os responsáveis por conectar sua empresa ao próximo nível de faturamento.</p>
+
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-card-inner">
+                        <div class="team-card-image"><img src="assets/team/Carlos.jpeg" alt="Carlos - CEO & Estrategista Digital"></div>
+                        <div class="team-card-info">
+                            <h3 class="team-member-name">Carlos</h3>
+                            <p class="team-member-role">CEO & Estrategista Digital</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-card-inner">
+                        <div class="team-card-image"><img src="assets/team/Maria.jpeg" alt="Maria Clara - Social Media"></div>
+                        <div class="team-card-info">
+                            <h3 class="team-member-name">Maria Clara</h3>
+                            <p class="team-member-role">Social Media</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-card-inner">
+                        <div class="team-card-image"><img src="assets/team/maya.jpeg" alt="Maya Marcucci - CopyWriter"></div>
+                        <div class="team-card-info">
+                            <h3 class="team-member-name">Maya Marcucci</h3>
+                            <p class="team-member-role">CopyWriter</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-card-inner">
+                        <div class="team-card-image"><img src="assets/team/Iagotrajano.png" alt="Iago Trajano - Especialista em Automações"></div>
+                        <div class="team-card-info">
+                            <h3 class="team-member-name">Iago Trajano</h3>
+                            <p class="team-member-role">Especialista em Automações</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-card-inner">
+                        <div class="team-card-image"><img src="https://i.ibb.co/SvxrV8r/2.png" alt="Esther - Gestora de Tráfego"></div>
+                        <div class="team-card-info">
+                            <h3 class="team-member-name">Esther</h3>
+                            <p class="team-member-role">Gestora de Tráfego</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-card-inner">
+                        <div class="team-card-image"><img src="assets/team/Mateus.jpeg" alt="Matheus Marcucci - Estrategista"></div>
+                        <div class="team-card-info">
+                            <h3 class="team-member-name">Matheus Marcucci</h3>
+                            <p class="team-member-role">Estrategista</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-section scroll-reveal">
+        <div class="container">
+            <span class="accent-pill-line"></span>
+            <h2 class="section-title">Resultados que Falam por Si</h2>
+            <p class="section-subtitle">Nossos parceiros não apenas validam nosso método, eles comprovam o impacto real da nossa parceria no crescimento de seus negócios.</p>
+
+            <div class="testimonial-carousel-container">
+                <div class="testimonial-slides">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/WBsirnQZ-ME" frameborder="0" allowfullscreen></iframe></div>
+                            <div class="testimonial-caption">Alvaro</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/eEVggM8Dbcc" frameborder="0" allowfullscreen></iframe></div>
+                            <div class="testimonial-caption">Maira</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/i9Isq8bklJQ" frameborder="0" allowfullscreen></iframe></div>
+                            <div class="testimonial-caption">Simone</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/900_OwGkuzs" frameborder="0" allowfullscreen></iframe></div>
+                            <div class="testimonial-caption">Flávia</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="video-container"><iframe src="https://www.youtube.com/embed/2Ttc3i1_6HU" frameborder="0" allowfullscreen></iframe></div>
+                            <div class="testimonial-caption">Rosa</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-nav-button prev">&lt;</button>
+                <button class="carousel-nav-button next">&gt;</button>
+            </div>
+            <div class="centered-cta-container">
+                <a href="https://w.app/cr8conecta" target="_blank" class="shiny-button">
+                    <span class="shiny-button-text">Ver Mais Depoimentos</span>
+                    <span class="shiny-button-icon">↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="faq-container scroll-reveal">
+                <span class="accent-pill-line"></span>
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <p class="section-subtitle">Tire suas principais dúvidas sobre como funciona a nossa atuação e aceleração comercial digital.</p>
+                
+                <div class="faq-item active">
+                    <button class="faq-trigger" onclick="toggleFaq(this)">
+                        <span>Por que o Método PAR 360 é superior ao tráfego pago tradicional?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content"><p>Porque agências tradicionais focam em métricas de vaidade, como cliques e impressões. Nós vamos além, implementando uma visão 360º que integra Posicionamento, Atração e Retenção. Isso elimina os pontos cegos do seu comercial, garantindo que cada real investido se transforme em oportunidades de venda reais, e não apenas em visitantes curiosos.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger" onclick="toggleFaq(this)">
+                        <span>Como a integração do CRM elimina os pontos cegos no meu comercial?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content"><p>A falta de um CRM estruturado é o principal motivo pelo qual empresas perdem até 70% das oportunidades geradas. Nós implementamos um funil de vendas inteligente e automatizado que organiza seus leads, capacita seu time para um atendimento de alta velocidade e garante que nenhum cliente potencial seja perdido por falta de acompanhamento. É a diferença entre ter um balde furado e um cofre de alta segurança para seus leads.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-trigger" onclick="toggleFaq(this)">
+                        <span>Qual a diferença entre a CR8 Conecta e uma agência de marketing comum?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-content"><p>Uma agência comum entrega artes e relatórios. A CR8 Conecta entrega uma engrenagem digital de crescimento. Atuamos como um braço estratégico do seu negócio, focados em processos, dados e performance comercial. Não somos um fornecedor; somos o seu parceiro de resultados, tão interessados no seu faturamento quanto você.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">CR8 CONECTA</div>
+                    <p class="footer-desc">Estruturando o posicionamento digital de empresas de ponta a ponta com foco em vendas reais e crescimento previsível.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li>Diferenciais</li>
+                        <li>Método PAR 360</li>
+                        <li>Segmentos</li>
+                        <li>Contato</li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>contato@cr8conecta.com.br</li>
+                        <li>Suporte ao Cliente</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 CR8 Conecta. Todos os direitos reservados.</div>
+                <a href="https://www.instagram.com/cr8conecta/" target="_blank" class="footer-social-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+            </div>
+            <div class="footer-presence">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="feather feather-globe globe-icon"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                <span>Operational presence: Brazil & EUA</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
